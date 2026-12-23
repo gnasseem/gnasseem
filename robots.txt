@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://www.nasseem.dev/sitemap.xml
+Sitemap: https://nasseem.dev/sitemap.xml
